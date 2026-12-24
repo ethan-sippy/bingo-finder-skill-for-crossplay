@@ -1,0 +1,12 @@
+# A word list you supplied yourself (tools/build_data.py --words). It may not be yours to publish.
+sweep/data/my-words.dawg.gz
+build/
+dist/
+*.skill
+
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+.DS_Store
