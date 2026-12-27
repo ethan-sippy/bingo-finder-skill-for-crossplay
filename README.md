@@ -9,7 +9,9 @@ Hints, leaves, swap advice, checking a word you found and naming the words are a
 
 ## Set it up
 
-Copy the `sweep` folder to `~/.claude/skills/`, or zip it and upload it where you manage your Claude skills. It needs only Python 3 and downloads nothing.
+In a Claude Code session on this repository, `/sweep` is already there: `.claude/skills/sweep` links to the `sweep` folder.
+
+To use it anywhere else, copy the `sweep` folder to `~/.claude/skills/`, or zip it and upload it where you manage your Claude skills. It needs only Python 3 and downloads nothing.
 
 ## About the words
 
